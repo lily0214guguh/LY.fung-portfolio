@@ -1,0 +1,53 @@
+.circles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  flex-shrink: 0;
+}
+
+.circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  margin-top: -18px;
+}
+
+.circle:first-child {
+  margin-top: 0;
+}
+
+.pink {
+  background: var(--accent-pink);
+  z-index: 3;
+}
+
+.blueLight {
+  background: var(--accent-blue);
+  opacity: 0.85;
+  z-index: 2;
+}
+
+.blueDark {
+  background: var(--accent-blue-dark);
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .circles {
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 24px;
+  }
+
+  .circle {
+    width: 56px;
+    height: 56px;
+    margin-top: 0;
+    margin-left: -12px;
+  }
+
+  .circle:first-child {
+    margin-left: 0;
+  }
+}

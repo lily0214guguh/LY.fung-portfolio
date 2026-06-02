@@ -1,0 +1,61 @@
+.divider {
+  padding: 16px 24px 8px;
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.lineWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 28px;
+}
+
+.dashedLine {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 0;
+  border-top: 1px dashed var(--border-light);
+  z-index: 0;
+}
+
+.labelLeft,
+.labelCenter,
+.labelRight {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-heading);
+  background: var(--bg-main);
+  padding: 0 8px;
+}
+
+.labelLeft {
+  padding-left: 0;
+}
+
+.labelRight {
+  padding-right: 0;
+}
+
+@media (max-width: 600px) {
+  .labelCenter {
+    display: none;
+  }
+
+  .labelLeft,
+  .labelRight {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,41 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 14px 32px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.pink {
+  background: var(--accent-pink);
+  color: var(--text-body);
+  box-shadow: var(--shadow-soft);
+  font-style: italic;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.pink:hover {
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
+}
+
+.blue {
+  background: var(--accent-blue);
+  color: #fff;
+  box-shadow: var(--shadow-button);
+}
+
+.blue:hover {
+  background: var(--accent-blue-dark);
+}
