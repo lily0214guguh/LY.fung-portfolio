@@ -24,7 +24,6 @@
 
 .blueLight {
   background: var(--accent-blue);
-  opacity: 0.85;
   z-index: 2;
 }
 
